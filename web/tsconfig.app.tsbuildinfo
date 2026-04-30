@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/api.ts","./src/main.tsx","./src/utils.ts","./src/components/ApiDocs.tsx","./src/components/ContactModal.tsx","./src/components/DomainPage.tsx","./src/components/Inbox.tsx","./src/components/MailModal.tsx","./src/components/Sidebar.tsx","./src/components/Topbar.tsx"],"version":"5.9.3"}
