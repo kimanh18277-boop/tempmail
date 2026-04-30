@@ -35,7 +35,7 @@ export function loadConfig(): Config {
     httpPort: envInt("HTTP_PORT", 3000),
     httpHost: process.env.HTTP_HOST ?? "0.0.0.0",
     dataDir: resolve(process.env.DATA_DIR ?? "./data"),
-    domains: envList("DOMAINS", ["tunaonag.dev", "mail.tunaonag.dev"]),
+    domains: envList("DOMAINS", ["tunaonag.dev"]),
     retentionHours: envInt("RETENTION_HOURS", 24),
     maxMessageBytes: envInt("MAX_MESSAGE_BYTES", 10 * 1024 * 1024),
     webDist: process.env.WEB_DIST,
